@@ -1,4 +1,5 @@
 public class Trie{
+  
   static class Node{
     Node children[];
     boolean eow;
