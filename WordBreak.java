@@ -16,6 +16,7 @@ public class WordBreak{
   static Node root = new Node();
 
   public static void insert(String word){
+    
     Node curr = root;
 
     for(int i=0;i<word.length();i++){
