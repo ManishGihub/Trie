@@ -55,6 +55,7 @@ public class WordBreak{
   }
 
   public static boolean wordbreak(String word){
+    
       if(word.length() == 0){
         return true;
       }
