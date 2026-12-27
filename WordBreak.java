@@ -1,6 +1,7 @@
 public class WordBreak{
 
   static class Node{
+    
     Node children[];
     boolean eow;
 
