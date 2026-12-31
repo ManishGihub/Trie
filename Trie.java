@@ -60,6 +60,7 @@ public class Trie{
     String words[] = {"the","a","there","their","any"};
 
     for(int i=0;i<words.length;i++){
+      
       insert(words[i]);
     }
 
