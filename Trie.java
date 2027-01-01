@@ -43,6 +43,7 @@ public class Trie{
       int idx = word.charAt(i) - 'a';
 
       if(curr.children[idx] == null){
+        
         return false;
       }
 
