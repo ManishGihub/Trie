@@ -63,6 +63,7 @@ public class WordBreak{
       }
 
       for(int i=1;i<=word.length();i++){
+        
         String firstWOrd = word.substring(0,i);
         String secWOrd = word.substring(i);
 
